@@ -82,9 +82,12 @@ select = [
     "E",   # pycodestyle
     "F",   # pyflakes
     "FBT", # flake8-boolean-trap
+    "G",   # flake8-logging-format
     "I",   # isort
+    "LOG", # flake8-logging
     "PT",  # flake8-pytest-style
     "PYI", # flake8-pyi
+    "T20", # flake8-print
     "UP",  # pyupgrade
 ]
 

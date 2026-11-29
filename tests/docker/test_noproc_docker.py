@@ -34,7 +34,6 @@ def test_postgres_docker_load(postgres_with_schema: Connection) -> None:
         # The search path by default is public, but without it,
         # every schema has to be written explicitly.
         cur.execute("select * from public.tokens")
-        print(cur.fetchall())
 
 
 @pytest.mark.asyncio
